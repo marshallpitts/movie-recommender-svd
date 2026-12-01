@@ -1,7 +1,7 @@
 # Predicting Movie Ratings with Low-Rank Matrices
 ![Test error of every model we built](figures/hero.png)
 
-**Our iterative SVD model predicted 9,968 hidden movie ratings with an RMSE of 0.9286 stars, a 2.71% improvement over our strongest baseline, while also identifying patterns in movie preferences without being given genre information.**
+**Our iterative SVD model predicted 9,968 hidden movie ratings with an RMSE of 0.9286 stars, reducing prediction error by 2.71% compared with our strongest baseline.**
 
 ## The Question
 
@@ -24,7 +24,7 @@ We used 90,032 ratings for training and held out 9,968 ratings for testing. Part
 
 The user and movie effects baseline had a test RMSE of 0.9545 stars. Filling missing ratings with movie averages before applying SVD produced an RMSE of 0.9742, which was worse than the baseline.
 
-In our main validation comparison, iterative SVD with rank 2 performed best and achieved a final test RMSE of 0.9286, a 2.71% improvement over the baseline. The baseline plus low-rank deviations model with rank 15 had the lowest observed test RMSE of 0.9250.
+Based on our main validation comparison, we selected iterative SVD with rank 2, which achieved a final test RMSE of 0.9286, a 2.71% improvement over the baseline. Although the baseline plus low-rank deviations model with rank 15 had the lowest observed test RMSE of 0.9250, our model selection was based on validation performance rather than test performance.
 
 ![Validation RMSE across different SVD ranks](figures/rmse_vs_k.png)
 
