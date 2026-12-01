@@ -3,13 +3,13 @@
 
 **Our iterative SVD model predicted 9,968 hidden movie ratings with an RMSE of 0.9286 stars, a 2.71% improvement over our strongest baseline, while also identifying patterns in movie preferences without being given genre information.**
 
-## The question
+## The Question
 
 Can you predict what someone will like from what everyone else likes?
 
 We wanted to see whether patterns in existing movie ratings could help us predict ratings that a user has not given. We compared simple averages with low-rank matrix approximations to see whether SVD could improve these predictions.
 
-## The idea
+## The Idea
 
 We used the MovieLens 100K dataset, which contains 100,000 ratings from 943 users across 1,682 movies. We arranged the ratings into a matrix with one row per user and one column per movie. About 93.7% of the matrix is empty.
 
@@ -20,7 +20,6 @@ We first estimated a baseline using the overall average, user effects, and movie
 We used 90,032 ratings for training and held out 9,968 ratings for testing. Part of the training data was used for validation to select the rank before evaluating the models on the test set.
 
 ## Results
-
 1. **SVD performed better when user and movie effects were removed first.**
 
 The user and movie effects baseline had a test RMSE of 0.9545 stars. Filling missing ratings with movie averages before applying SVD produced an RMSE of 0.9742, which was worse than the baseline.
@@ -60,7 +59,7 @@ The notebooks are organized in the following order:
 | [04_what_it_learned.ipynb](notebooks/04_what_it_learned.ipynb) | Examines latent factors and personalized recommendations. |
 | [05_hero_figure.ipynb](notebooks/05_hero_figure.ipynb) | Summarizes the final test RMSE results. |
 
-## Data and references
+## Data and References
 
 - MovieLens 100K, GroupLens Research: https://grouplens.org/datasets/movielens/100k/. The dataset is not included in this repository, as required by its license.
 - F. M. Harper and J. A. Konstan (2015). The MovieLens Datasets: History and Context. ACM Transactions on Interactive Intelligent Systems, 5(4).
@@ -72,7 +71,7 @@ ChatGPT was used to help review the project requirements, understand the purpose
 
 ## About
 
-[Insert all group members' names]
+Marshall Pitts, Jaylen Graham, Kennedy Poag
 
 MATH 344L: Applied Linear Algebra Lab
 
